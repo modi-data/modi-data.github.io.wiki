@@ -1,42 +1,18 @@
 # Introduction
-[[ Introduction | Home#introduction ]]
-\
-[[ Required knowledge | Home#required-knowledge ]]
+This is a static website based on the [Jekyll](https://jekyllrb.com/) framework and [al-folio](https://github.com/alshedivat/al-folio) template. The goal is to have a simple low-maintenance website managed by MPS that shows student projects.
+The site consist of 4 main parts:
+- **Home page**, with a short introduction about MPS.
+- **Student Projects**, contains a list of all the student projects.
+- **Featured Publications**, contains a list of some relevant publications made by MPS.
+- **Repositories**, contains a list of public repositories that MPS works on.
 
-# Setup and Update
-[[ Prerequisite | Setup-and-Update#prerequisite ]]
-\
-[[ Clone source | Setup-and-Update#clone-source ]]
-\
-[[ Pull source | Setup-and-Update#pull-source ]]
-\
-[[ Push to source| Setup-and-Update#push-to-source ]]
-\
-[[ Run and Test the website | Setup-and-Update#run-and-test-the-website ]]
+## Required knowledge
+Markdown files contain all the content on the site. Jekyll generates the site from these files.
+- [Markdown](https://www.markdownguide.org/)
 
-# Tutorials
-### Add project
-[[ Structure | Add-project#structure ]]
+**Optional**
 \
-[[ Images | Add-project#images ]]
-\
-[[ Citations | Add-project#citations ]]
-\
-[[ Advanced | Add-project#advanced ]]
-
-### Add publications
-[[ Structure | Add-publications#structure ]]
-
-### Add repositories
-[[ Structure | Add-repositories#structure ]]
-
-### Manage student projects
-[[ Structure | Manage-student-projects#structure ]]
-
-### Manage home page
-[[ Structure | Manage-home-page#structure ]]
-
-# Technology stack
-[[ Framework | Technology-stack#framework-and-tools ]]
-\
-[[ Implement changes | Technology-stack#implement-changes-and-updates]]
+We can add HTML and Liquid code in our Markdown files to make it look a bit more fancy. 
+Liquid is a simple language used by Jekyll to generate HTML code.
+- Some knowledge about HTML
+- Some knowledge about [Liquid](https://shopify.github.io/liquid/)
