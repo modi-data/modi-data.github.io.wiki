@@ -1,5 +1,5 @@
 # Introduction
-The map uses the [Openlayers](https://openlayers.org/) library which also provides maps for free (unlike apple and google maps). It is very flexible and relatively straight forward to use once you understand how it works.
+The map uses the [Openlayers](https://openlayers.org/) library which also provides maps for free (unlike apple and google maps). It is very flexible and relatively straight forward to use once you understand how it works. A map is build up from different 'layers', these layers contain different parts of information about the map. A carefully crafted layer can be quite a powerful way to communicate information to the user.
 
 ## Usage
 A map consist of 2 components: a div and some js.
