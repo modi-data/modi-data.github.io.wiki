@@ -35,5 +35,8 @@ Popup:
 
 We need to manually set the content of the popup with some js.
 
+Some other features:
+If our custom map has markers enabled and it is clicked with a button other than the left mouse button, it sets the value of an input div with id = 'locationID' to the location where the map was clicked. This way the user can easily set a location without needing to manualy write the location.
+
 ## Future
 A significant amount of metadata might not have a clearly defined location were its data was recorded. Some data might have been recorded on a network of roads, in multiple different regions or at arbitrary places. This means that we can not show a specific "correct" location on the map were such a dataset was recorded. The map could instead show regions where data was recorded instead of locations, however it's unclear if this a viable option. There might however be use cases were a map and the ability to search by location is usefull. A client might want to have the metadata of all the datasets recorder on a certain road.
