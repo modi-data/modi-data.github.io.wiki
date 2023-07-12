@@ -25,7 +25,7 @@ Add a new marker to the map:
 
 
 #### Popup
-A map can also optionally show a popup when a marker is clicked. The popup will appear above the marker.
+Our custom map can also optionally show a popup when a marker is clicked. The popup will appear above the marker.
 
 ![image](https://github.com/modi-data/modi-data.github.io/assets/27429421/2c077d30-d82a-427f-9bd6-54058c570063)
 
