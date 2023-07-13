@@ -5,6 +5,9 @@
 \
 [[ Future | Home#future ]]
 
+# Jekyll Basics
+[[ Introduction | JekyllBasics#introduction ]]
+
 # Map
 [[ Introduction | Map#introduction ]]
 \
