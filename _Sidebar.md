@@ -6,7 +6,7 @@
 [[ Future | Home#future ]]
 
 # Jekyll Basics
-[[ Introduction | JekyllBasics#introduction ]]
+[[ Introduction | Jekyll-basics#introduction ]]
 
 # Map
 [[ Introduction | Map#introduction ]]
